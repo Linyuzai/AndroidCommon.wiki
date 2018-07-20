@@ -1,7 +1,7 @@
 ## Blurring
 ## EasonBar
 ## EasonIcon
-* [Getting Started]()
+* [Getting Started](https://github.com/Linyuzai/AndroidCommon/wiki/EasonIcon_GettingStarted)
 * [Icon Attributes]()
   * [Universal Attributes]()
   * [Support Attributes]()
