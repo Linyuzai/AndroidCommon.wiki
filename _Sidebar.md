@@ -5,6 +5,7 @@
 * [Icon Attributes]()
   * [Universal Attributes]()
   * [Support Attributes]()
+* [Icon Types]()
 * [Combine graphics]()
 * [Custom graphics]()
   * [Extends PaintSet]()
