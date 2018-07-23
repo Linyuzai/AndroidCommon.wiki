@@ -19,6 +19,7 @@
 |icon_pen_join|The join of paint.<br>（Icon的画笔Join）|miter|icon.setPenJoin(Join join)|
 |icon_pen_style|The style of paint.<br>（Icon的画笔Style）|stroke|icon.setPenStyle(Style style)|
 |icon_type|The type of icon.<br>（Icon的类型）|none|icon.setType(Type type)|
+
 Take notice of the object is icon or painter when you use code to setting attributes.
 
 当使用代码来设置属性时，注意对象是icon或painter。
