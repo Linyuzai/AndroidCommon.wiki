@@ -19,4 +19,69 @@
 |icon_pen_join|The join of paint.<br>（Icon的画笔Join）|miter|icon.setPenJoin(Join join)|
 |icon_pen_style|The style of paint.<br>（Icon的画笔Style）|stroke|icon.setPenStyle(Style style)|
 |icon_type|The type of icon.<br>（Icon的类型）|none|icon.setType(Type type)|
+Take notice of the object is icon or painter when you use code to setting attributes.
+
+当使用代码来设置属性时，注意对象是icon或painter。
+
+[Type(icon_type) List]()
 ### Support Attributes（支持属性）
+|Attribute Name（属性）|Description（描述）|Default Value（默认值）|Code（代码）|
+|---|---|---|---|
+|icon_auxiliary_color|Auxiliary color.<br>（辅助色）|white（白色）|icon.setAuxiliaryColor(int color)|
+|icon_auxiliary_scale|Auxiliary scale.<br>（辅助缩放）|0.5f|icon.setAuxiliaryScale(float scale)|
+|icon_round_all|Round.<br>（圆角弧度）|0f||
+|icon_round_left_top|Left top round.<br>（左上角圆角弧度）|0.0f|icon.setLeftTopRound(float r)|
+|icon_round_left_bottom|Left bottom round.<br>（左下角圆角弧度）|0.0f|icon.setLeftBottomRound(float r)|
+|icon_round_right_top|Right top round.<br>（右上角圆角弧度）|0.0f|icon.setRightTopRound(float r)|
+|icon_round_right_bottom|Right bottom round.<br>（右下角圆角弧度）|0.0f|icon.setRightBottomRound(float r)|
+|icon_arc_angle_start|Start angle.<br>（开始的角度）|0.0f|icon.setStartAngle(float a)|
+|icon_arc_angle_sweep|Sweep angle.<br>（扫过的角度）|0.0f|icon.setSweepAngle(float a)|
+|icon_arc_center|Auxiliary color.<br>（是否连接中心点）|false|icon.setUseCenter(boolean b)|
+|icon_image_res|image resource id.<br>（图片资源id）|NO_ID = -1|icon.setBitmap(Bitmap bmp)|
+|icon_polygon_edge_count|Edge count.<br>（边数）|3|icon.setEdgeCount(int count)|
+|icon_polygon_extra_offset|Extra offset.<br>（两点之间额外的偏移量）|0.0f|icon.setExtraOffset(float f)|
+|icon_polygon_pen_size_scale|Pen size scale.<br>（画笔宽度的缩放倍数）|1.0f|icon.setPenSizeScale(float scale)|
+|icon_path_effect_corner|Path Effect corner.<br>（PathEffect中的CornerPathEffect）|0.0f|icon.setPathEffect(PathEffect e)|
+|icon_text|Text.<br>（文本）|null|icon.setText(String text)|
+|icon_text_size|Text size.<br>（字体大小）|0f|icon.setTextSize(float size)|
+### Xml Example
+```
+<eason.linyuzai.easonicon.EasonIcon
+  android:layout_width="100dp"
+  android:layout_height="100dp"
+  app:icon_percent_center="1.0"
+  app:icon_percent_center_x="1.0"
+  app:icon_percent_center_y="1.0"
+  app:icon_percent="1.0"
+  app:icon_percent_x="1.0"
+  app:icon_percent_y="1.0"
+  app:icon_percent_offset="0.0"
+  app:icon_percent_offset_x="0.0"
+  app:icon_percent_offset_y="0.0"
+  app:icon_offset="0dp"
+  app:icon_offset_x="0dp"
+  app:icon_offset_y="0dp"
+  app:icon_color="@android:color/white"
+  app:icon_pen_size="1dp"
+  app:icon_pen_cap="round"
+  app:icon_pen_join="miter"
+  app:icon_pen_style="stroke"
+  app:icon_type="none"
+  app:icon_auxiliary_color="@android:color/white"
+  app:icon_auxiliary_scale="0.5"
+  app:icon_round_all="2dp"
+  app:icon_round_left_top="1dp"
+  app:icon_round_left_bottom="2dp"
+  app:icon_round_right_top="3dp"
+  app:icon_round_right_bottom="4dp"
+  app:icon_arc_angle_start="0"
+  app:icon_arc_angle_sweep="120"
+  app:icon_arc_center="true"
+  app:icon_image_res="@mipmap/pic"
+  app:icon_polygon_edge_count="8"
+  app:icon_polygon_extra_offset="-78dp"
+  app:icon_polygon_pen_size_scale="0.8"
+  app:icon_path_effect_corner="30dp"
+  app:icon_text="@string/app_name"
+  app:icon_text_size="13sp"/>
+```
