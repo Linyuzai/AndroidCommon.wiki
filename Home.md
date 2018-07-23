@@ -6,6 +6,6 @@ Include Modules:
 
 ### EasonBar
 
-### [EasonIcon](https://github.com/Linyuzai/AndroidCommon/wiki/EasonIcon_GettingStarted)
+### EasonIcon[English](https://github.com/Linyuzai/AndroidCommon/wiki/EasonIcon_GettingStarted_En)/[中文](https://github.com/Linyuzai/AndroidCommon/wiki/EasonIcon_GettingStarted_Zh)
 
 ### Elib
