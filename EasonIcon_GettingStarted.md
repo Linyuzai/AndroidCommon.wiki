@@ -1,14 +1,14 @@
 # EasonIcon
-Compiling Environment
+Compiling Environment（编译环境）
 ```
 Java8
 ```
-Compile Library
+Compile Library（导库）
 ```
 implementation 'eason.linyuzai:eason-icon:1.0.1'
 ```
-### How to use
-Java Code
+### How to use（怎样使用）
+Java Code（代码）
 ```
 EasonIcon icon = new EasonIcon(this);
 icon.setType(Type type);
@@ -23,6 +23,6 @@ Xml
   app:icon_pen_size="3dp"
   app:icon_type="" />
 ```
-Usually make layout_width is as same as layout_height.
+Usually set layout_width and layout_height as the same value.
 
-And these two Attributes are necessary.
+通常设置layout_width和layout_height为一样的值。
