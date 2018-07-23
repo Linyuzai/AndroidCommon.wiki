@@ -12,6 +12,7 @@ Java Code
 ```
 EasonIcon icon = new EasonIcon(this);
 icon.setType(Type type);
+//icon.addPainter(Painter painter);
 ```
 Xml
 ```
