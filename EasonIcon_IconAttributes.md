@@ -2,8 +2,8 @@
 |Attribute Name（属性）|Description（描述）|Default Value（默认值）|Code（代码）|
 |---|---|---|---|
 |icon_percent_center|Scale with center.<br>（居中缩放）|No default value.Set icon_percent_center_x and icon_percent_center_y in reality.<br>（无默认值。实际上是设置icon_percent_center_x和icon_percent_center_y）|painter.setCenterPercent(float f)|
-|icon_percent_center_x| centered      |   $12 |
-|icon_percent_center_y| are neat      |    $1 |
+|icon_percent_center_x|Scale with center in X.<br>（在x轴上居中缩放）|No default value.Set icon_percent_x, icon_percent_offset_x and icon_offset_x in reality.<br>（无默认值。实际上是设置icon_percent_x，icon_percent_offset_x 和 icon_offset_x）|painter.setCenterPercentX(float f)|
+|icon_percent_center_y|Scale with center in Y.<br>（在y轴上居中缩放）|No default value.Set icon_percent_y, icon_percent_offset_y and icon_offset_y in reality.<br>（无默认值。实际上是设置icon_percent_y，icon_percent_offset_y 和 icon_offset_y）|painter.setCenterPercentY(float f)|
 |icon_percent| right-aligned | $1600 |
 |icon_percent_x| centered      |   $12 |
 |icon_percent_y| are neat      |    $1 |
